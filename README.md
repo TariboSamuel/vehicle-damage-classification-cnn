@@ -5,12 +5,12 @@ A custom Convolutional Neural Network (CNN) for automated multi-class vehicle da
 ## Project Overview
 
 This project classifies vehicle damage images into six categories commonly encountered in insurance assessments:
-- `0` — **crack**: Surface fractures on lights or body panels
-- `1` — **scratch**: Linear abrasions on paintwork
-- `2` — **tire_flat**: Deflated or damaged tires
-- `3` — **dent**: Depressions in vehicle bodywork
-- `4` — **glass_shatter**: Fractured or broken windows and windshields
-- `5` — **lamp_broken**: Smashed or non-functional headlights/taillights
+- `0`: **crack**: Surface fractures on lights or body panels
+- `1`: **scratch**: Linear abrasions on paintwork
+- `2`: **tire_flat**: Deflated or damaged tires
+- `3`: **dent**: Depressions in vehicle bodywork
+- `4`: **glass_shatter**: Fractured or broken windows and windshields
+- `5`: **lamp_broken**: Smashed or non-functional headlights/taillights
 
 The notebook [notebooks/vehicle-damage-insurance-claim-verification.ipynb](notebooks/vehicle-damage-insurance-claim-verification.ipynb) covers data ingestion, stratified splitting, class-imbalance analysis, data augmentation, custom 3-block CNN design, learning-rate hyperparameter tuning, class-weighted training, overfitting analysis, and held-out test evaluation.
 
@@ -61,4 +61,4 @@ See [results/evaluation-results/evaluation-summary.md](results/evaluation-result
 
 ## License
 
-This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
